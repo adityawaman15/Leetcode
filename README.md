@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/adityawaman15/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0051-n-queens](https://github.com/adityawaman15/Leetcode/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/adityawaman15/Leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/adityawaman15/Leetcode/tree/master/0090-subsets-ii) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/adityawaman15/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityawaman15/Leetcode/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/adityawaman15/Leetcode/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/adityawaman15/Leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/adityawaman15/Leetcode/tree/master/0090-subsets-ii) |
 ## Matrix
@@ -238,4 +240,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/adityawaman15/Leetcode/tree/master/0090-subsets-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/adityawaman15/Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
