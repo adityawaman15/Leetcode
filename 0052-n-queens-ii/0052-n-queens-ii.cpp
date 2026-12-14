@@ -42,10 +42,10 @@ public:
         
         
     }
-    void solve(int col, vector<string> &ans, int n,vector<vector<string>> &final){
+    void solve(int col, vector<string> &ans, int n,int &final){
         //base case
         if(col == n){
-            final.push_back(ans);
+            final++;
             return;
         }
         
@@ -73,9 +73,9 @@ public:
             h = h + '.';
         }
         vector<string> ans (n,h);
-        vector<vector<string>> final;
+        int final = 0;
         solve(0,ans,n,final);
-        return final.size();
+        return final;
         
     }
 };  
