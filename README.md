@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/adityawaman15/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/adityawaman15/Leetcode/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/adityawaman15/Leetcode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/adityawaman15/Leetcode/tree/master/0090-subsets-ii) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/adityawaman15/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/adityawaman15/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/adityawaman15/Leetcode/tree/master/0013-roman-to-integer) |
+| [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/adityawaman15/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0208-implement-trie-prefix-tree](https://github.com/adityawaman15/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adityawaman15/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityawaman15/Leetcode/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/adityawaman15/Leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/adityawaman15/Leetcode/tree/master/0052-n-queens-ii) |
 | [0079-word-search](https://github.com/adityawaman15/Leetcode/tree/master/0079-word-search) |
@@ -236,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/adityawaman15/Leetcode/tree/master/0079-word-search) |
 ## Bit Manipulation
 |  |
@@ -244,6 +248,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/adityawaman15/Leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/adityawaman15/Leetcode/tree/master/0052-n-queens-ii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
