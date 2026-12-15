@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/adityawaman15/Leetcode/tree/master/0090-subsets-ii) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/adityawaman15/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adityawaman15/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0200-number-of-islands](https://github.com/adityawaman15/Leetcode/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityawaman15/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0542-01-matrix](https://github.com/adityawaman15/Leetcode/tree/master/0542-01-matrix) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adityawaman15/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/adityawaman15/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/adityawaman15/Leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adityawaman15/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
+| [0200-number-of-islands](https://github.com/adityawaman15/Leetcode/tree/master/0200-number-of-islands) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/adityawaman15/Leetcode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityawaman15/Leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityawaman15/Leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/adityawaman15/Leetcode/tree/master/0200-number-of-islands) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/adityawaman15/Leetcode/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0542-01-matrix](https://github.com/adityawaman15/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/adityawaman15/Leetcode/tree/master/0547-number-of-provinces) |
@@ -253,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/adityawaman15/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/adityawaman15/Leetcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/adityawaman15/Leetcode/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/adityawaman15/Leetcode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/adityawaman15/Leetcode/tree/master/0994-rotting-oranges) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/adityawaman15/Leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
@@ -273,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/adityawaman15/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adityawaman15/Leetcode/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
