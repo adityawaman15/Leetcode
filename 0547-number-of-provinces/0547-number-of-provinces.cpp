@@ -2,25 +2,19 @@ class Solution {
 public:
 
     void BFS(unordered_map<int, vector<int>> &AdjList,
-         unordered_map<int, bool> &visited,int node) {
+         unordered_map<int, bool> &visited, int node) {
 
-    queue<int> q;
-    q.push(node);
-    visited[node] = 1;
 
-    while(!q.empty()) {
+            visited[node] = 1;
 
-        int frontNode = q.front();
-        q.pop();
-
-        for(auto i : AdjList[frontNode]) {
-            if(!visited[i]) {
-                q.push(i);
-                visited[i] = 1;
+            for(auto i: AdjList[node]){
+                if(!visited[i]){
+                    BFS(AdjList,visited,i);
+                }
             }
-        }
-    }
+
 }
+
     void AdjListCreate(unordered_map<int, vector<int>> &AdjList,
     vector<vector<int>> &isConnected) {
 
