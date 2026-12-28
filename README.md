@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1268-search-suggestions-system](https://github.com/adityawaman15/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1720-decode-xored-array](https://github.com/adityawaman15/Leetcode/tree/master/1720-decode-xored-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/adityawaman15/Leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/adityawaman15/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/adityawaman15/Leetcode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Hash Table
 |  |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/adityawaman15/Leetcode/tree/master/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/adityawaman15/Leetcode/tree/master/0268-missing-number) |
 | [1720-decode-xored-array](https://github.com/adityawaman15/Leetcode/tree/master/1720-decode-xored-array) |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/adityawaman15/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Algorithm X
 |  |
 | ------- |
