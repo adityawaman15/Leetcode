@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/adityawaman15/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/adityawaman15/Leetcode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0399-evaluate-division](https://github.com/adityawaman15/Leetcode/tree/master/0399-evaluate-division) |
+| [0485-max-consecutive-ones](https://github.com/adityawaman15/Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0542-01-matrix](https://github.com/adityawaman15/Leetcode/tree/master/0542-01-matrix) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adityawaman15/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0994-rotting-oranges](https://github.com/adityawaman15/Leetcode/tree/master/0994-rotting-oranges) |
