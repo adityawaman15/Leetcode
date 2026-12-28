@@ -5,7 +5,7 @@ public:
         for(int x:derived){
             XOR ^= x;
         }
-        return XOR == 0;
+        return !XOR;
         
     }
 };
