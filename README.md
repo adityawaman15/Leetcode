@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1268-search-suggestions-system](https://github.com/adityawaman15/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1720-decode-xored-array](https://github.com/adityawaman15/Leetcode/tree/master/1720-decode-xored-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/adityawaman15/Leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/adityawaman15/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/adityawaman15/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2683-neighboring-bitwise-xor](https://github.com/adityawaman15/Leetcode/tree/master/2683-neighboring-bitwise-xor) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/adityawaman15/Leetcode/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityawaman15/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/adityawaman15/Leetcode/tree/master/0189-rotate-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/adityawaman15/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/adityawaman15/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Greedy
 |  |
 | ------- |
@@ -361,4 +363,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/adityawaman15/Leetcode/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/adityawaman15/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
