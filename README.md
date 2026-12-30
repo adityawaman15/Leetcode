@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/adityawaman15/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityawaman15/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/adityawaman15/Leetcode/tree/master/0031-next-permutation) |
 | [0036-valid-sudoku](https://github.com/adityawaman15/Leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/adityawaman15/Leetcode/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/adityawaman15/Leetcode/tree/master/0046-permutations) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityawaman15/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/adityawaman15/Leetcode/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/adityawaman15/Leetcode/tree/master/0189-rotate-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/adityawaman15/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityawaman15/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
