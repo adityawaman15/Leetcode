@@ -9,12 +9,12 @@ public:
             if(ch == '('){
                 count++;
                 if(count > 1){
-                    ans.push_back(ch);
+                    ans+=ch;
                 }
             }
             else{
                 if(count > 1){
-                    ans.push_back(ch);
+                    ans+=ch;
                 }
                 count--;
             }
