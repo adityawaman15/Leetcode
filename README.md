@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1268-search-suggestions-system](https://github.com/adityawaman15/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/adityawaman15/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/adityawaman15/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1539-kth-missing-positive-number](https://github.com/adityawaman15/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1720-decode-xored-array](https://github.com/adityawaman15/Leetcode/tree/master/1720-decode-xored-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/adityawaman15/Leetcode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/adityawaman15/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/adityawaman15/Leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [1382-balance-a-binary-search-tree](https://github.com/adityawaman15/Leetcode/tree/master/1382-balance-a-binary-search-tree) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/adityawaman15/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1539-kth-missing-positive-number](https://github.com/adityawaman15/Leetcode/tree/master/1539-kth-missing-positive-number) |
 ## Binary Lifting
 |  |
 | ------- |
